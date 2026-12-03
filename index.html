@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Management System</h1>
+        <p>Manage your student records</p>
+    </header>
+
+    <main>
+
+        <section class="form-section">
+
+            <h2>Add New Student</h2>
+
+            <form id="studentForm">
+
+                <input type="text"
+                       id="name"
+                       placeholder="Student Name"
+                       required>
+
+                <input type="email"
+                       id="email"
+                       placeholder="Student Email"
+                       required>
+
+                <input type="text"
+                       id="city"
+                       placeholder="City"
+                       required>
+
+                <button type="submit">
+                    Add Student
+                </button>
+
+            </form>
+
+        </section>
+
+        <section>
+
+            <h2>All Students</h2>
+
+            <input type="text"
+                   id="search"
+                   placeholder="Search students...">
+
+            <p id="message">Loading students...</p>
+
+            <div id="students"></div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
